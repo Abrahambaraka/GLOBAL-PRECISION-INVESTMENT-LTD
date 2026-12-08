@@ -373,15 +373,15 @@ export const Header: React.FC<HeaderProps> = ({
 
             <div className="grid grid-cols-2 gap-2 text-xs font-semibold">
               <a
-                href="tel:+260960641318"
+                href="tel:+260770359433"
                 className="py-2 px-3 rounded-lg bg-slate-100 hover:bg-[#0f2c59] text-slate-800 hover:text-white flex items-center justify-center gap-1.5 transition-all text-[11px] active:scale-95 font-mono"
               >
                 <Phone className="w-3.5 h-3.5 text-[#f9a825]" />
-                <span>+260 960 641 318</span>
+                <span>+260 770 359 433</span>
               </a>
 
               <a
-                href="https://wa.me/260960641318"
+                href="https://wa.me/260770359433"
                 target="_blank"
                 rel="noreferrer"
                 className="py-2 px-3 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center gap-1.5 transition-all text-[11px] active:scale-95 font-semibold"

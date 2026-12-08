@@ -269,7 +269,7 @@ export const SectorDetailPage: React.FC<SectorDetailPageProps> = ({
                 </button>
 
                 <a
-                  href={`https://wa.me/260960641318?text=${encodeURIComponent(
+                  href={`https://wa.me/260770359433?text=${encodeURIComponent(
                     `Bonjour GLOBAL PRECISION INVESTMENT, je vous contacte au sujet du secteur : ${currentSector.name}.`
                   )}`}
                   target="_blank"
@@ -277,7 +277,7 @@ export const SectorDetailPage: React.FC<SectorDetailPageProps> = ({
                   className="w-full py-2.5 px-3.5 sm:px-4 text-[11px] sm:text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 rounded-[0.25rem] bg-emerald-600 hover:bg-emerald-500 text-white transition-colors cursor-pointer"
                 >
                   <MessageCircle className="w-4 h-4" />
-                  <span>WhatsApp : +260 960 641 318</span>
+                  <span>WhatsApp : +260 770 359 433</span>
                 </a>
               </div>
             </div>
@@ -529,11 +529,11 @@ export const SectorDetailPage: React.FC<SectorDetailPageProps> = ({
                 {/* Direct Contacts Row */}
                 <div className="flex flex-wrap items-center gap-2.5 sm:gap-4 text-[11px] sm:text-xs font-mono">
                   <a
-                    href="tel:+260960641318"
+                    href="tel:+260770359433"
                     className="flex items-center gap-1.5 sm:gap-2 bg-white/10 hover:bg-white/20 border border-white/20 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-[0.25rem] text-white transition-colors"
                   >
                     <Phone className="w-3.5 h-3.5 text-[#f9a825]" />
-                    <span>+260 960 641 318</span>
+                    <span>+260 770 359 433</span>
                   </a>
                   <a
                     href="tel:+260766557185"
@@ -558,7 +558,7 @@ export const SectorDetailPage: React.FC<SectorDetailPageProps> = ({
                 </button>
 
                 <a
-                  href={`https://wa.me/260960641318?text=${encodeURIComponent(
+                  href={`https://wa.me/260770359433?text=${encodeURIComponent(
                     `Bonjour GLOBAL PRECISION INVESTMENT, je vous contacte depuis la page : ${currentSector.name}.`
                   )}`}
                   target="_blank"

@@ -7,7 +7,7 @@ interface FloatingWhatsAppProps {
 }
 
 export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ currentLang }) => {
-  const phoneNumber = '260960641318';
+  const phoneNumber = '260770359433';
   const defaultMessage =
     currentLang === 'fr'
       ? 'Bonjour GLOBAL PRECISION INVESTMENT, je souhaite échanger au sujet de vos services.'

@@ -357,11 +357,11 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                         </span>
                         <div className="space-y-2 font-mono">
                           <div className="flex flex-wrap items-center justify-between gap-2 bg-slate-50 p-2 sm:p-2.5 rounded border border-slate-100 hover:bg-slate-100/70 transition-colors">
-                            <a href="tel:+260960641318" className="font-bold text-slate-900 hover:text-[#0f2c59]">
-                              +260 960 641 318
+                            <a href="tel:+260770359433" className="font-bold text-slate-900 hover:text-[#0f2c59]">
+                              +260 770 359 433
                             </a>
                             <a
-                              href="https://wa.me/260960641318"
+                              href="https://wa.me/260770359433"
                               target="_blank"
                               rel="noreferrer"
                               className="text-[10px] uppercase font-bold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 px-2 py-0.5 rounded flex items-center gap-1 active:scale-95 transition-transform"

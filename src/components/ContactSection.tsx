@@ -301,13 +301,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                   <div className="space-y-1.5 pt-0.5 font-mono">
                     <div className="flex flex-wrap items-center gap-2 sm:gap-3">
                       <a
-                        href="tel:+260960641318"
+                        href="tel:+260770359433"
                         className="font-bold text-slate-900 hover:text-[#0f2c59] text-xs sm:text-sm"
                       >
-                        +260 960 641 318
+                        +260 770 359 433
                       </a>
                       <a
-                        href="https://wa.me/260960641318"
+                        href="https://wa.me/260770359433"
                         target="_blank"
                         rel="noreferrer"
                         className="text-[10px] uppercase font-bold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 px-2 py-0.5 rounded-[0.2rem] transition-colors"

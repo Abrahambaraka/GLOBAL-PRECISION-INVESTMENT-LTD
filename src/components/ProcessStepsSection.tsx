@@ -207,11 +207,11 @@ export const ProcessStepsSection: React.FC<ProcessStepsSectionProps> = ({
                 <ArrowRight className="w-4 h-4" />
               </button>
               <a
-                href="tel:+260960641318"
+                href="tel:+260770359433"
                 className="btn-outline-navy !text-white !border-white/30 hover:!bg-white/10 w-full sm:w-auto px-4 py-2.5 sm:py-3 text-[11px] sm:text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 active:scale-95 transition-transform"
               >
                 <PhoneCall className="w-4 h-4 text-[#f9a825]" />
-                <span className="font-mono">+260 960 641 318</span>
+                <span className="font-mono">+260 770 359 433</span>
               </a>
             </div>
           </div>
